@@ -1,0 +1,49 @@
+# Rust
+backend/target/
+backend-rust/target/
+**/target/
+# Node / Vite
+frontend/node_modules/
+frontend/.npm-cache/
+frontend/npm-cache/
+frontend/dist/
+frontend/.vite/
+frontend/tsconfig.tsbuildinfo
+# Environment and secrets
+.env
+.env.*
+!.env.example
+# Databases and runtime files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+# IDE / OS
+.vscode/
+.idea/
+.git-new/
+.DS_Store
+Thumbs.db
+
+/ai-service/.env
+/ai-service/.venv/
+/ai-service/__pycache__/
+/ai-service/eval-results/
+
+# Local environments and alternate build directories.
+.venv/
+__pycache__/
+*.pyc
+/backend-target-email/
+/backend-target/
+
+# Private runtime assets; keep placeholder directories only.
+/backend/recharge_images/**
+!/backend/recharge_images/**/
+!/backend/recharge_images/**/.gitkeep
+/backups/
+*.dump
+*.p12
+*.pfx
+*.pem
+*.key

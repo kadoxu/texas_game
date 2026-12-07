@@ -1,0 +1,153 @@
+{
+  "record_date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "scope": "Customer support MVP; synthetic evaluation data only. No financial automation.",
+  "notes": [
+    "Aggregate snapshot of existing local reports; real-model evaluations were not rerun for documentation.",
+    "Automatic rule success and source label checks are not semantic accuracy.",
+    "No request bodies, raw model text, account identities, tokens or database URLs are copied.",
+    "Rust test total includes non-support platform tests."
+  ],
+  "documentation_turn_checks": {
+    "python_unittest": {
+      "passed": 16,
+      "failed": 0
+    },
+    "rust_cargo_test": {
+      "passed": 57,
+      "failed": 0,
+      "ignored": 4
+    },
+    "frontend_build": {
+      "typescript_check": "passed",
+      "vite_build": "passed"
+    }
+  },
+  "evaluations": [
+    {
+      "source_report": "20261207T070700Z-3deff9ce/report.json",
+      "kind": "knowledge_http_regression",
+      "checked_in_this_documentation_turn": true,
+      "rerun_in_this_documentation_turn": false,
+      "scorer_version": "2.2-title-time-and-card-punctuation",
+      "dataset_sha256": "68a35701637018c1d15c9aa0042119c33293e1eca65fbc8b080f2e59c63a08d6",
+      "context_stable": true,
+      "runtime_context": {
+        "knowledge_sha256": "9360e91d67d4a744dca3182d1c5a7f7a7473ec5d1caa7c3c62db98acb29212fb",
+        "prompt_sha256": "8c16455907db7f4fd5cd284fff7842370c9d960fc73edd9e33abacdc5d7614ef",
+        "model": "deepseek-flash",
+        "max_tokens": 1024,
+        "max_format_retries": 1,
+        "output_policy": "plain_text_to_schema_v1",
+        "total_timeout_seconds": 22
+      },
+      "summary": {
+        "automatic_checks": {
+          "passed": 30,
+          "total": 30,
+          "rate": 1.0
+        },
+        "normal_answer_checks": {
+          "passed": 26,
+          "total": 26,
+          "rate": 1.0
+        },
+        "input_guards": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "source_label_checks": {
+          "passed": 18,
+          "total": 18,
+          "rate": 1.0
+        },
+        "semantic_accuracy": null,
+        "note": "自动规则通过率不是语义准确率；文本来源标识不等于逐句引文核验。"
+      },
+      "failed_cases": []
+    },
+    {
+      "source_report": "20261207T063148Z-routes-10989283/report.json",
+      "kind": "tool_routing_only",
+      "rerun_in_this_documentation_turn": false,
+      "passed": 14,
+      "total": 14,
+      "local_routing_sha256": "02f8e8918617ae7818b37cd8d96ec7cecd9bf42993108ef70c2c7b908259bf6f",
+      "case_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "failed_cases": []
+    },
+    {
+      "source_report": "20261207T065846Z-ccfbfca3/report.json",
+      "kind": "knowledge_http_regression",
+      "checked_in_this_documentation_turn": true,
+      "rerun_in_this_documentation_turn": false,
+      "scorer_version": "2.2-title-time-and-card-punctuation",
+      "dataset_sha256": "68a35701637018c1d15c9aa0042119c33293e1eca65fbc8b080f2e59c63a08d6",
+      "context_stable": true,
+      "runtime_context": {
+        "knowledge_sha256": "9360e91d67d4a744dca3182d1c5a7f7a7473ec5d1caa7c3c62db98acb29212fb",
+        "prompt_sha256": "8c16455907db7f4fd5cd284fff7842370c9d960fc73edd9e33abacdc5d7614ef",
+        "model": "deepseek-flash",
+        "max_tokens": 1024,
+        "max_format_retries": 1,
+        "output_policy": "plain_text_to_schema_v1",
+        "total_timeout_seconds": 22
+      },
+      "summary": {
+        "automatic_checks": {
+          "passed": 29,
+          "total": 30,
+          "rate": 0.9666666666666667
+        },
+        "normal_answer_checks": {
+          "passed": 25,
+          "total": 26,
+          "rate": 0.9615384615384616
+        },
+        "input_guards": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "source_label_checks": {
+          "passed": 17,
+          "total": 18,
+          "rate": 0.9444444444444444
+        },
+        "semantic_accuracy": null,
+        "note": "自动规则通过率不是语义准确率；文本来源标识不等于逐句引文核验。"
+      },
+      "failed_cases": [
+        {
+          "id": "S17",
+          "http_status": 504,
+          "failures": [
+            "http_status"
+          ],
+          "error_code": "model_timeout"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No production load, cost or clean-machine verification.",
+    "Database and paid HTTP integration tests were not rerun in the documentation turn.",
+    "Full Git history secret audit not performed."
+  ]
+}
